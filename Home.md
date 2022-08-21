@@ -35,6 +35,7 @@ This can pose as a really difficult task which is where this article comes in, t
 From this list the developer would get to know the different features of the different Golang frameworks, to give them an insight into what they can achieve with each framework.
 
 #### What is Golang?
+![golang logo](https://github.com/Succyvibe/Top-5-Golang-framework-2022-/blob/main/golang-icon.jpg)
 
 Goland is an open-source, statically typed programming language that is becoming more popular in the web development community due to its built-in net/http library and how simple it is to create a Go HTTP server.
 
