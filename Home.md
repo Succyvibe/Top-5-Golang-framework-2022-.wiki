@@ -93,7 +93,7 @@ Based on the popularity according to the GitHub star, we have the following list
 5. [fasthttp](https://github.com/valyala/fasthttp)
 
 ### gin
-![gin logo](https://github.com/Succyvibe/Top-5-Golang-framework-2022-/blob/main/gin-log.png)
+![gin logo](https://github.com/Succyvibe/Top-5-Golang-framework-2022-/blob/main/gin-logo.jpg)
 
 gin ranks first on our list with 62.1K stars and 6.8k forks on GitHub making it the most popular framework amongst the top 5 Golang frameworks.
 gin is a high-performance HTTP web framework basically used for building web applications, microservices, and RESTful APIs in(Go).
