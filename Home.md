@@ -154,7 +154,7 @@ It is inspired by Tornado, Sinatra, and Flask.
 **Biggest drawback:** beego is not a great tool in the hands of a beginner since it's not easy to master due to its possibilities and scope. it is a tool for an experienced developer.
 
 ### Go Kit 
-
+![Go kit logo](https://github.com/Succyvibe/Top-5-Golang-framework-2022-/blob/main/gokit-logo.png)
 
 Go kit is not a framework but a library and it is a lightly opinionated toolkit designed for building microservices and also suited for building elegant monoliths in Go.
 
