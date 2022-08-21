@@ -246,6 +246,7 @@ Fast HTTP comes with a lot of features which I will be listing a few and also a 
 I have one bonus for you which is fiber
 
 ### Fiber
+![fiber logo](https://github.com/Succyvibe/Top-5-Golang-framework-2022-/blob/main/fiber.png)
 Fiber is another Golang framework that you can consider learning especially if you're new to Go and you're looking to start creating web applications quickly.
 
 Furthermore, if you have worked with Node.js and express then getting along with fiber won't be difficult since many methods and principles will seem very common to you.
