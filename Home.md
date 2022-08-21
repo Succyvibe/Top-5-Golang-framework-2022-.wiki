@@ -11,8 +11,6 @@
 
 [The Top 5 Golang Framework](#The-Top-5-Golang-Framework)
 
-[Which Framework to use](#Which-Framework-to-use)
-
 [Conclusion](#Conclusion)
 
 #### Introduction
