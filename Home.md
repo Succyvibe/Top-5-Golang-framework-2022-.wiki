@@ -119,7 +119,8 @@ Furthermore, it comes with the following key features:
 
 **Biggest drawback:** gin is suitable for building small applications but not suitable for developing large server applications or complex enterprise-level server functions.
 
-### beego Framework
+### beego Framework 
+![beego-logo](https://github.com/Succyvibe/Top-5-Golang-framework-2022-/blob/main/beego_logo.png)
 
 beego ranks second on the list of top 5 Golang frameworks with 28.7k stars and 5.5k forks on Github. 
 It is an open-source, high-performance web framework used for developing enterprise applications and for the quick launching of API.
