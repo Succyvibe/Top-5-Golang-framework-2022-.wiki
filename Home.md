@@ -219,6 +219,7 @@ It is an extensible and minimalist web framework with a well-optimized zero-heap
 **Biggest drawback:** The echo framework can be maintained only by one developer and the code is updated infrequently.
 
 ### Fast Http
+![Fasthttp logo](https://github.com/Succyvibe/Top-5-Golang-framework-2022-/blob/main/fasthttp.jpg)
 
 Fast HTTP server known to be up to 10 times faster than net/http, became the go-to for developers due to the limitations of net/http. In terms of optimization possibilities, the fast HTTP framework offers a quick HTTP server and client API.
 With fast HTTP we can manage over 200K rps and over 1.5M concurrent keep-alive connections per physical server.
