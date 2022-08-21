@@ -155,6 +155,7 @@ It is inspired by Tornado, Sinatra, and Flask.
 
 ### Go Kit 
 
+
 Go kit is not a framework but a library and it is a lightly opinionated toolkit designed for building microservices and also suited for building elegant monoliths in Go.
 
 Ranking third with 23.7k stars and 2.3k forks on gitHub. It comprises packages and guidelines that provide a comprehensive, and robust way to build microservices for organizations of any size.
@@ -191,6 +192,7 @@ There are three major components in the Go kit-based application architecture:
 **Biggest drawback:** The overhead of adding an API to service is very high due to the heavy use of interfaces.
 
 ### echo Framework
+![echo-logo](https://github.com/Succyvibe/Top-5-Golang-framework-2022-/blob/main/echo.png)
 
 When it comes to high-performance, echo is one of the Golang frameworks with high performance, with 23.5K star and 2k fork on gitHub it ranks as fourth on our list.
 It is an extensible and minimalist web framework with a well-optimized zero-heap HTTP router, which causes routes in echo to be intelligently prioritized
