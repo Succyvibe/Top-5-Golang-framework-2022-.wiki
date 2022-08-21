@@ -1,5 +1,5 @@
 # Top 5 Golang Frameworks (2022)
-![banner](https://github.com/Succyvibe/Top-5-Golang-framework-2022-/blob/main/golang-frame1.png)
+![banner](https://github.com/Succyvibe/Top-5-Golang-framework-2022-/blob/main/banner.jpg)
 
 #### Table of Content
 
